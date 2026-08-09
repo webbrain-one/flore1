@@ -1,3 +1,5 @@
+
+
 # 🌸 Flore 1 [Not updated anymore]
  This is the first **python** 2D-ANSI game engine **rendering in the terminal**.
  This library features the engine class itself, along with some utilitary classes for a more efficient use of it.
@@ -64,7 +66,7 @@
 - Terminals that do not support thoses will never be compatibles. 
 - Flore1 is not using ncurses
 
-# <a name="exemples"></a>Examples
+# <a name="examples"></a>Examples
 ### ⏳ Refresh example 1 :
 #### Description:
 Prints `1`, `test` and `3.14` 2 times per second.
